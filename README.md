@@ -47,7 +47,6 @@ RDB_Shcherbak_Course_Project/
 ├── index.php            # Точка входу у веб-застосунок
 ├── style.css            # Стилі оформлення
 ├── tour_agency.sql      # SQL-дамп бази даних
-├── users.sql            # Створення ролей і користувачів MySQL
 └── README.md            # Документація проєкту
 ```
 
